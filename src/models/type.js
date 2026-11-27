@@ -4,7 +4,7 @@ const { Schema } = mongoose;
 
 const typeSchema = new Schema(
     {
-        type: {
+        title: {
             type: String,
             required: true,
             unique: true,

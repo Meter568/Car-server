@@ -37,6 +37,7 @@ const carSchema = new Schema(
         },
         logo: {
             type: String,
+            default: 'unknown_car.png',
         },
         typeId: Schema.Types.ObjectId,
     },

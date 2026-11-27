@@ -9,8 +9,8 @@ module.exports.paginationCar = async (req, res, next) => {
     };
 
     const pagination = {
-        limit: result ?? 5,
-        offset: (page - 1) * result || 0,
+        limit: Number(result) ?? 5,
+        offset: Number((page - 1) * result) || 0,
     };
 
     try {
