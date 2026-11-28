@@ -58,5 +58,56 @@ Content-Disposition: form-data; name="typeId"
 Content-Disposition: form-data; name="logo"; filename="mustang.png"
 Content-Type: image/png
 
-< ./images/examples/ford_mustang_gt.png
+< ../../public/images/examples/ford_mustang_gt.png
 --MyBoundary--
+
+### Update car with image
+PUT http://localhost:5000/api/cars/6b0ab1ec29498237bdf2db05 HTTP/1.1
+Content-Type: multipart/form-data; boundary=MyBoundary
+
+--MyBoundary
+Content-Disposition: form-data; name="brand"
+
+Ford12
+--MyBoundary
+Content-Disposition: form-data; name="model"
+
+Mustang GT
+--MyBoundary
+Content-Disposition: form-data; name="year"
+
+2024
+--MyBoundary
+Content-Disposition: form-data; name="color"
+
+Blue
+--MyBoundary
+Content-Disposition: form-data; name="engine_type"
+
+Petrol
+--MyBoundary
+Content-Disposition: form-data; name="bodywork_type"
+
+Coupe
+--MyBoundary
+Content-Disposition: form-data; name="gear_type"
+
+Manual
+--MyBoundary
+Content-Disposition: form-data; name="new"
+
+true
+--MyBoundary
+Content-Disposition: form-data; name="typeId"
+
+6b09de806fccc477ac2ee7e8
+--MyBoundary
+Content-Disposition: form-data; name="logo"; filename="mustang.png"
+Content-Type: image/png
+
+< ../../public/images/examples/ford_mustang_gt.png
+--MyBoundary--
+
+### Delete car
+DELETE http://localhost:5000/api/cars/6b0ab38b29498237bdf2db06
+Content-Type: application/json

@@ -23,6 +23,7 @@ const createCar = async () => {
     await Car.create(carsWithTypeId);
 };
 
-// createCar();
+
+createCar();
 
 server.listen(PORT, () => console.log(`Server has been started on port ${PORT}`));

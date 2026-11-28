@@ -7,18 +7,33 @@ const carSchema = new Schema(
         brand: {
             type: String,
             required: true,
+            trim: true,
+            minlength: 2,
+            maxlength: 64,
         },
         model: {
             type: String,
             required: true,
+            trim: true,
+            minlength: 2,
+            maxlength: 64,
         },
         year: {
             type: Number,
             required: true,
+            min: 1886,
+            max: new Date().getFullYear(),
+            validate: {
+                validator: Number.isInteger,
+                message: 'Year must be an integer',
+            },
         },
         color: {
             type: String,
-            default: 'white',
+            required: true,
+            trim: true,
+            minlength: 3,
+            maxlength: 64,
         },
         engine_type: {
             type: String,
@@ -34,12 +49,16 @@ const carSchema = new Schema(
         },
         new: {
             type: Boolean,
+            default: true,
         },
         logo: {
             type: String,
-            default: 'unknown_car.png',
         },
-        typeId: Schema.Types.ObjectId,
+        typeId: {
+            type: Schema.Types.ObjectId,
+            ref: 'Type',
+            required: true,
+        },
     },
     { timestamps: true, versionKey: false },
 );
