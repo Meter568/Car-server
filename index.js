@@ -24,6 +24,6 @@ const createCar = async () => {
 };
 
 
-createCar();
+// createCar();
 
 server.listen(PORT, () => console.log(`Server has been started on port ${PORT}`));
