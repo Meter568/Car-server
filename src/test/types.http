@@ -1,0 +1,26 @@
+POST http://localhost:5000/api/types
+Content-Type: application/json
+
+{
+    "title": "Racing"
+}
+
+###
+GET http://localhost:5000/api/types
+Content-Type: application/json
+
+###
+GET http://localhost:5000/api/types/6b09de806fccc477ac2ee7e5
+Content-Type: application/json
+
+###
+PATCH http://localhost:5000/api/types/6b0a91fab106a84da49e9690
+Content-Type: application/json
+
+{
+    "title": "Racing12"
+}
+
+###
+DELETE http://localhost:5000/api/types/6b0a90a099bf8b31ad26cfac
+Content-Type: application/json

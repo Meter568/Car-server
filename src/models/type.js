@@ -8,6 +8,8 @@ const typeSchema = new Schema(
             type: String,
             required: true,
             unique: true,
+            min: 2,
+            max: 64,
         },
     },
     { timestamps: true, versionKey: false },

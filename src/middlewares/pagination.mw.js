@@ -1,4 +1,4 @@
-const PAGINATION_SCHEMA = require('../utils/schemas/pagination');
+const { PAGINATION_SCHEMA } = require('../utils/schemas');
 
 module.exports.paginationCar = async (req, res, next) => {
     const { page, result } = req.query;
